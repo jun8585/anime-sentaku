@@ -1,0 +1,463 @@
+[
+  {
+    "id": "current-mood",
+    "text": "今、どんな気分？",
+    "subtitle": "直感で選んでね",
+    "type": "single",
+    "category": "current-mood",
+    "priority": 1,
+    "answers": [
+      {
+        "id": "want-laugh",
+        "text": "笑いたい",
+        "emoji": "😂",
+        "scoreModifiers": [
+          { "attribute": "comedy", "attributeType": "genre", "weight": 3 },
+          { "attribute": "light-hearted", "attributeType": "mood", "weight": 3 },
+          { "attribute": "wholesome", "attributeType": "mood", "weight": 2 },
+          { "attribute": "uplifting", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "want-cry",
+        "text": "泣きたい",
+        "emoji": "😭",
+        "scoreModifiers": [
+          { "attribute": "drama", "attributeType": "genre", "weight": 3 },
+          { "attribute": "romance", "attributeType": "genre", "weight": 2 },
+          { "attribute": "emotional", "attributeType": "mood", "weight": 3 },
+          { "attribute": "melancholic", "attributeType": "mood", "weight": 2 }
+        ]
+      },
+      {
+        "id": "want-excitement",
+        "text": "興奮したい",
+        "emoji": "🔥",
+        "scoreModifiers": [
+          { "attribute": "action", "attributeType": "genre", "weight": 3 },
+          { "attribute": "adventure", "attributeType": "genre", "weight": 2 },
+          { "attribute": "thrilling", "attributeType": "mood", "weight": 3 },
+          { "attribute": "intense", "attributeType": "mood", "weight": 2 },
+          { "attribute": "epic", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "want-think",
+        "text": "考えたい",
+        "emoji": "🤔",
+        "scoreModifiers": [
+          { "attribute": "mystery", "attributeType": "genre", "weight": 2 },
+          { "attribute": "psychological", "attributeType": "genre", "weight": 3 },
+          { "attribute": "sci-fi", "attributeType": "genre", "weight": 1 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 3 },
+          { "attribute": "dark", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "want-relax",
+        "text": "リラックスしたい",
+        "emoji": "☕",
+        "scoreModifiers": [
+          { "attribute": "slice-of-life", "attributeType": "genre", "weight": 3 },
+          { "attribute": "comedy", "attributeType": "genre", "weight": 1 },
+          { "attribute": "relaxing", "attributeType": "mood", "weight": 3 },
+          { "attribute": "wholesome", "attributeType": "mood", "weight": 2 },
+          { "attribute": "light-hearted", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "surprise-me",
+        "text": "おまかせ！",
+        "emoji": "🎲",
+        "scoreModifiers": []
+      }
+    ]
+  },
+  {
+    "id": "genre",
+    "text": "どんなジャンルが気になる？",
+    "subtitle": "2つまで選べるよ",
+    "type": "multi",
+    "maxSelections": 2,
+    "category": "genre",
+    "priority": 2,
+    "answers": [
+      {
+        "id": "action-adventure",
+        "text": "アクション・冒険",
+        "emoji": "⚔️",
+        "scoreModifiers": [
+          { "attribute": "action", "attributeType": "genre", "weight": 3 },
+          { "attribute": "adventure", "attributeType": "genre", "weight": 2 },
+          { "attribute": "intense", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "romance-drama",
+        "text": "恋愛・ドラマ",
+        "emoji": "💕",
+        "scoreModifiers": [
+          { "attribute": "romance", "attributeType": "genre", "weight": 3 },
+          { "attribute": "drama", "attributeType": "genre", "weight": 2 },
+          { "attribute": "emotional", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "comedy",
+        "text": "コメディ",
+        "emoji": "🤣",
+        "scoreModifiers": [
+          { "attribute": "comedy", "attributeType": "genre", "weight": 3 },
+          { "attribute": "light-hearted", "attributeType": "mood", "weight": 2 }
+        ]
+      },
+      {
+        "id": "scifi-fantasy",
+        "text": "SF・ファンタジー",
+        "emoji": "🌌",
+        "scoreModifiers": [
+          { "attribute": "sci-fi", "attributeType": "genre", "weight": 3 },
+          { "attribute": "fantasy", "attributeType": "genre", "weight": 3 },
+          { "attribute": "epic", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "mystery-thriller",
+        "text": "ミステリー・サスペンス",
+        "emoji": "🔍",
+        "scoreModifiers": [
+          { "attribute": "mystery", "attributeType": "genre", "weight": 3 },
+          { "attribute": "thriller", "attributeType": "genre", "weight": 2 },
+          { "attribute": "psychological", "attributeType": "genre", "weight": 1 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "slice-of-life",
+        "text": "日常系",
+        "emoji": "🏠",
+        "scoreModifiers": [
+          { "attribute": "slice-of-life", "attributeType": "genre", "weight": 3 },
+          { "attribute": "relaxing", "attributeType": "mood", "weight": 2 },
+          { "attribute": "wholesome", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "genre-any",
+        "text": "何でもOK",
+        "emoji": "🌈",
+        "scoreModifiers": []
+      }
+    ]
+  },
+  {
+    "id": "mood-atmosphere",
+    "text": "どんな雰囲気がいい？",
+    "subtitle": "作品全体のトーンを選んでね",
+    "type": "single",
+    "category": "mood-atmosphere",
+    "priority": 3,
+    "answers": [
+      {
+        "id": "light-fun",
+        "text": "明るくて楽しい",
+        "emoji": "☀️",
+        "scoreModifiers": [
+          { "attribute": "light-hearted", "attributeType": "mood", "weight": 3 },
+          { "attribute": "uplifting", "attributeType": "mood", "weight": 2 },
+          { "attribute": "wholesome", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "dark-serious",
+        "text": "ダーク・シリアス",
+        "emoji": "🌑",
+        "scoreModifiers": [
+          { "attribute": "dark", "attributeType": "mood", "weight": 3 },
+          { "attribute": "intense", "attributeType": "mood", "weight": 2 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "emotional-deep",
+        "text": "感動・深い",
+        "emoji": "💎",
+        "scoreModifiers": [
+          { "attribute": "emotional", "attributeType": "mood", "weight": 3 },
+          { "attribute": "melancholic", "attributeType": "mood", "weight": 2 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "thrilling-intense",
+        "text": "スリリング・手に汗握る",
+        "emoji": "⚡",
+        "scoreModifiers": [
+          { "attribute": "thrilling", "attributeType": "mood", "weight": 3 },
+          { "attribute": "intense", "attributeType": "mood", "weight": 2 },
+          { "attribute": "epic", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "calm-relaxing",
+        "text": "穏やか・癒し",
+        "emoji": "🍵",
+        "scoreModifiers": [
+          { "attribute": "relaxing", "attributeType": "mood", "weight": 3 },
+          { "attribute": "wholesome", "attributeType": "mood", "weight": 2 },
+          { "attribute": "light-hearted", "attributeType": "mood", "weight": 1 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "episodes",
+    "text": "どれくらいの長さがいい？",
+    "subtitle": "見る時間に合わせて選んでね",
+    "type": "single",
+    "category": "episodes",
+    "priority": 4,
+    "answers": [
+      {
+        "id": "short",
+        "text": "サクッと短め (1〜13話)",
+        "emoji": "⏱️",
+        "scoreModifiers": [
+          { "attribute": "short", "attributeType": "episodes", "weight": 3 }
+        ]
+      },
+      {
+        "id": "medium",
+        "text": "ちょうどいい (14〜26話)",
+        "emoji": "📺",
+        "scoreModifiers": [
+          { "attribute": "medium", "attributeType": "episodes", "weight": 3 }
+        ]
+      },
+      {
+        "id": "long",
+        "text": "じっくり長編 (27話以上)",
+        "emoji": "📚",
+        "scoreModifiers": [
+          { "attribute": "long", "attributeType": "episodes", "weight": 3 }
+        ]
+      },
+      {
+        "id": "movie",
+        "text": "映画がいい",
+        "emoji": "🎬",
+        "scoreModifiers": [
+          { "attribute": "movie", "attributeType": "episodes", "weight": 3 }
+        ]
+      },
+      {
+        "id": "episodes-any",
+        "text": "こだわらない",
+        "emoji": "🤷",
+        "scoreModifiers": []
+      }
+    ]
+  },
+  {
+    "id": "era",
+    "text": "いつ頃の作品がいい？",
+    "subtitle": "年代で雰囲気も変わるよ",
+    "type": "single",
+    "category": "era",
+    "priority": 5,
+    "answers": [
+      {
+        "id": "classic",
+        "text": "クラシック名作 (〜2009年)",
+        "emoji": "📼",
+        "description": "エヴァ、カウボーイビバップ世代",
+        "scoreModifiers": [
+          { "attribute": "classic", "attributeType": "era", "weight": 3 }
+        ]
+      },
+      {
+        "id": "2010s",
+        "text": "黄金期 (2010年代)",
+        "emoji": "✨",
+        "description": "進撃の巨人、SAO世代",
+        "scoreModifiers": [
+          { "attribute": "2010s", "attributeType": "era", "weight": 3 }
+        ]
+      },
+      {
+        "id": "recent",
+        "text": "最近の作品 (2020年〜)",
+        "emoji": "🆕",
+        "description": "鬼滅、推しの子世代",
+        "scoreModifiers": [
+          { "attribute": "recent", "attributeType": "era", "weight": 3 }
+        ]
+      },
+      {
+        "id": "era-any",
+        "text": "こだわらない",
+        "emoji": "🤷",
+        "scoreModifiers": []
+      }
+    ]
+  },
+  {
+    "id": "themes",
+    "text": "気になるテーマはある？",
+    "subtitle": "2つまで選べるよ",
+    "type": "multi",
+    "maxSelections": 2,
+    "category": "themes",
+    "priority": 6,
+    "condition": {
+      "questionId": "genre",
+      "answerId": ["action-adventure", "scifi-fantasy"],
+      "operator": "includes"
+    },
+    "answers": [
+      {
+        "id": "isekai",
+        "text": "異世界転生",
+        "emoji": "🌀",
+        "scoreModifiers": [
+          { "attribute": "isekai", "attributeType": "theme", "weight": 3 },
+          { "attribute": "fantasy", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "mecha-robot",
+        "text": "ロボット・メカ",
+        "emoji": "🤖",
+        "scoreModifiers": [
+          { "attribute": "mecha", "attributeType": "genre", "weight": 3 },
+          { "attribute": "sci-fi", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "supernatural",
+        "text": "超能力・超自然",
+        "emoji": "👻",
+        "scoreModifiers": [
+          { "attribute": "supernatural", "attributeType": "theme", "weight": 3 },
+          { "attribute": "supernatural", "attributeType": "genre", "weight": 2 }
+        ]
+      },
+      {
+        "id": "time-travel",
+        "text": "タイムトラベル",
+        "emoji": "⏳",
+        "scoreModifiers": [
+          { "attribute": "time-travel", "attributeType": "theme", "weight": 3 },
+          { "attribute": "sci-fi", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "survival",
+        "text": "サバイバル",
+        "emoji": "🏕️",
+        "scoreModifiers": [
+          { "attribute": "survival", "attributeType": "theme", "weight": 3 },
+          { "attribute": "thrilling", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "theme-any",
+        "text": "特にない",
+        "emoji": "🤷",
+        "scoreModifiers": []
+      }
+    ]
+  },
+  {
+    "id": "complexity",
+    "text": "ストーリーの複雑さは？",
+    "subtitle": "どのくらい頭を使いたい？",
+    "type": "single",
+    "category": "complexity",
+    "priority": 7,
+    "condition": {
+      "questionId": "current-mood",
+      "answerId": ["want-think"],
+      "operator": "includes"
+    },
+    "answers": [
+      {
+        "id": "simple",
+        "text": "シンプルで楽しめる",
+        "emoji": "😊",
+        "scoreModifiers": [
+          { "attribute": "simple", "attributeType": "complexity", "weight": 3 }
+        ]
+      },
+      {
+        "id": "moderate",
+        "text": "適度にひねりがある",
+        "emoji": "🧩",
+        "scoreModifiers": [
+          { "attribute": "moderate", "attributeType": "complexity", "weight": 3 }
+        ]
+      },
+      {
+        "id": "complex",
+        "text": "複雑で深い考察ができる",
+        "emoji": "🧠",
+        "scoreModifiers": [
+          { "attribute": "complex", "attributeType": "complexity", "weight": 3 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 1 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "audience",
+    "text": "ターゲット層の好みはある？",
+    "subtitle": "作品の傾向が変わるよ",
+    "type": "single",
+    "category": "audience",
+    "priority": 8,
+    "answers": [
+      {
+        "id": "shounen",
+        "text": "少年向け（熱いバトル）",
+        "emoji": "💪",
+        "scoreModifiers": [
+          { "attribute": "shounen", "attributeType": "audience", "weight": 3 },
+          { "attribute": "action", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "seinen",
+        "text": "青年向け（大人のテーマ）",
+        "emoji": "🎩",
+        "scoreModifiers": [
+          { "attribute": "seinen", "attributeType": "audience", "weight": 3 },
+          { "attribute": "thought-provoking", "attributeType": "mood", "weight": 1 }
+        ]
+      },
+      {
+        "id": "shoujo",
+        "text": "少女向け（恋愛・友情）",
+        "emoji": "🌸",
+        "scoreModifiers": [
+          { "attribute": "shoujo", "attributeType": "audience", "weight": 3 },
+          { "attribute": "romance", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "josei",
+        "text": "女性向け（リアルな人間関係）",
+        "emoji": "🍷",
+        "scoreModifiers": [
+          { "attribute": "josei", "attributeType": "audience", "weight": 3 },
+          { "attribute": "drama", "attributeType": "genre", "weight": 1 }
+        ]
+      },
+      {
+        "id": "audience-any",
+        "text": "こだわらない",
+        "emoji": "🤷",
+        "scoreModifiers": []
+      }
+    ]
+  }
+]
